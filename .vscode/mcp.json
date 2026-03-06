@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "health-assistant": {
+      "command": "npx",
+      "args": ["ts-node", "src/index.ts"],
+      "env": {}
+    }
+  }
+}
